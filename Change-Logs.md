@@ -8,9 +8,13 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 ### Added
 
+* Option for "Remove empty lines"
+
 ### Changed
 
 ### Fixed
+
+* Add TTL for cached data
 
 ## [v0.1.0] - 2023-09-12
 
