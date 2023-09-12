@@ -12,6 +12,11 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 ### Fixed
 
-[Unreleased]: https://github.com/mudream4869/novel_txt_to_epub/commits/main
+## [v0.1.0] - 2023-09-12
+
+First release 🎉
+
+[Unreleased]: https://github.com/mudream4869/novel_txt_to_epub/compare/v0.1.0...HEAD
+[v0.1.0]: https://github.com/mudream4869/novel_txt_to_epub/commits/v0.1.0
 
 
