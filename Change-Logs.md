@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 ### Added
 
+* Support description DC tag
 * Option for "Remove empty lines"
 
 ### Changed
