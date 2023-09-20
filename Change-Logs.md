@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 * Support description DC tag
 * Option for "Remove empty lines"
+* Add Images-Epub tool
 
 ### Changed
 
