@@ -8,6 +8,14 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 ### Added
 
+### Changed
+
+### Fixed
+
+## [v0.2.0] - 2023-09-22
+
+### Added
+
 * Add Images-Epub tool
 * Support description DC tag
 * Option for "Remove empty lines"
