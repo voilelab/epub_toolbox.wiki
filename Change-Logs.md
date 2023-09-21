@@ -8,9 +8,11 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 ### Added
 
+* Add Images-Epub tool
 * Support description DC tag
 * Option for "Remove empty lines"
-* Add Images-Epub tool
+* Support selecting encoding
+* Option for "Remove empty chapter"
 
 ### Changed
 
