@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 * Option for "Remove empty lines"
 * Support selecting encoding
 * Option for "Remove empty chapter"
+* Use pyinstaller to build windows executable
 
 ### Changed
 
