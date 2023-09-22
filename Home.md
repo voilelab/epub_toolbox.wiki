@@ -1,2 +1,2 @@
-Welcome to the novel_txt_to_epub wiki!
+Welcome to the epub_toolbox wiki!
 
