@@ -36,8 +36,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 First release 🎉
 
-[Unreleased]: https://github.com/mudream4869/novel_txt_to_epub/compare/v0.2.0...HEAD
-[v0.2.0]: https://github.com/mudream4869/novel_txt_to_epub/commits/v0.2.0
-[v0.1.0]: https://github.com/mudream4869/novel_txt_to_epub/commits/v0.1.0
+[Unreleased]: https://github.com/mudream4869/epub_toolbox/compare/v0.2.0...HEAD
+[v0.2.0]: https://github.com/mudream4869/epub_toolbox/commits/v0.2.0
+[v0.1.0]: https://github.com/mudream4869/epub_toolbox/commits/v0.1.0
 
 
