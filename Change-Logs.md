@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 ### Added
 
+* ImagesToEpub: Support image preview
+* ImagesToEpub: Support image OCR
+
 ### Changed
 
 ### Fixed
